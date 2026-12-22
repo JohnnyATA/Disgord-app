@@ -1,6 +1,6 @@
 # برنامج Disgord لويندوز
 
-مكالمات ومشاركة شاشة ودردشة، لك ولأصدقائك. الحساب نفسه الذي تستعمله في الموقع: https://disgord.onrender.com
+مكالمات ومشاركة شاشة ودردشة، لك ولأصدقائك. الحساب نفسه الذي تستعمله في الموقع: https://disgord-eu.onrender.com
 
 **[تحميل Disgord-Setup.exe](https://github.com/JohnnyATA/Disgord-app/releases/latest/download/Disgord-Setup.exe)**
 
@@ -12,7 +12,7 @@
 
 # Disgord for Windows
 
-Calls, screen sharing and chat for you and your friends. Same account as on the website: https://disgord.onrender.com
+Calls, screen sharing and chat for you and your friends. Same account as on the website: https://disgord-eu.onrender.com
 
 **[Download Disgord-Setup.exe](https://github.com/JohnnyATA/Disgord-app/releases/latest/download/Disgord-Setup.exe)**
 
